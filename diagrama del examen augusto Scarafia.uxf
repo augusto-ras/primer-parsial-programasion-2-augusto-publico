@@ -1,0 +1,49 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><help_text>Space for diagram notes</help_text><element><id>UMLClass</id><coordinates><x>530</x><y>330</y><w>500</w><h>120</h></coordinates><panel_attributes> empresa de turismo
+-
+distintos tipos de vehículos: Colectivos turísticos , Vans ejecutivas, Lanchas turísticas
+-
+patente: String
+marca: String
+capacidadPasajeros: int
+anioFabricacion: int</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>490</x><y>670</y><w>180</w><h>50</h></coordinates><panel_attributes>ColectivoTuristico
+-
+cantidadpisos: 1 o 2</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>740</x><y>670</y><w>200</w><h>50</h></coordinates><panel_attributes>Vans ejecutivas
+-
+aireAcondicionado: true/false</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1000</x><y>680</y><w>230</w><h>50</h></coordinates><panel_attributes>Lanchas turísticas
+-
+tipoMotor: NAFTA, DIESEL o ELECTRICO</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>570</x><y>440</y><w>40</w><h>250</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;230;20;10</additional_attributes></element><element><id>Relation</id><coordinates><x>790</x><y>440</y><w>50</w><h>250</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>30;230;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1010</x><y>440</y><w>70</w><h>260</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>50;240;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>0</x><y>360</y><w>450</w><h>180</h></coordinates><panel_attributes>Menú del sistema
+-
+*Agregar vehículo
+*Mostrar todos los vehículos
+*Realizar servicios turísticos
+*Buscar vehículo por patente
+*Mostrar vehículos con capacidad mayor a un valor ingresado
+*Mostrar vehículos ordenados por año de fabricación descendente
+*Mostrar vehículos ordenados por capacidad de pasajeros descendente
+*Salir</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>440</x><y>390</y><w>110</w><h>30</h></coordinates><panel_attributes>lt=&lt;&lt;.</panel_attributes><additional_attributes>90;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>30</x><y>130</y><w>300</w><h>110</h></coordinates><panel_attributes>reglas 
+-
+Solo se permite utilizar ArrayList.
+No HashMap, Set, LinkedList, Streams ni Lambdas.
+No interfaces gráficas.
+Resolver utilizando estructuras vistas en clase.</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>530</x><y>90</y><w>260</w><h>190</h></coordinates><panel_attributes>un vehículo
+-
+tipo de vehículos
+-
+atributo general:
+patente
+marca
+capacidadPasajero
+anioFabricacion
+-
+atributo especifico:
+cantidadpisos
+aireAcondicionado
+tipoMotor 
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>870</x><y>100</y><w>230</w><h>140</h></coordinates><panel_attributes>un ejemplo
+-
+tipo de vehículos: Colectivos turísticos
+patente:"1932"
+marca:"safira"
+capacidadPasajeros: 6
+anioFabriacacion: 1990
+cantidadpisos: 1 </panel_attributes><additional_attributes></additional_attributes></element></diagram>
