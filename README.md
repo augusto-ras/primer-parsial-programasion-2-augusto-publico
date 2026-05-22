@@ -1,1 +1,1 @@
-# primer-parsial-programasion-2-augusto-pubico
+# primer-parsial-programasion-2-augusto-publico
